@@ -1,0 +1,9 @@
+{
+  "name": "founder-desk",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": { "start": "node dashboard.mjs", "test": "node --test test/check.mjs", "mcp": "node server.mjs" },
+  "dependencies": {"@modelcontextprotocol/sdk":"1.32.2","zod":"^4.1.0"}
+}

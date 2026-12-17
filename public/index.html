@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Founder Desk</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><b>FD &nbsp; / &nbsp; Founder Desk</b><span>Local workspace · Drafts only</span></header>
+<main><div class="top"><div><small>COMPANY OPERATIONS</small><h1>Review desk</h1></div><button id="refresh">Refresh board</button></div>
+<p id="notice" role="status"></p>
+<div class="layout"><aside><form id="create"><h2>Assign a task</h2>
+<label>Owner<select name="owner" required></select></label>
+<label>Deliverable<input name="title" maxlength="120" placeholder="Weekly priority brief" required></label>
+<label>Brief<textarea name="brief" maxlength="6000" rows="7" placeholder="Goal, deadline, evidence, constraints and what success looks like. Use sample data." required></textarea></label>
+<button class="solid">Create task</button></form>
+<p>Copy an open task’s prompt into your Codex project. Refresh after the agent submits its draft. Acceptance records your review only.</p>
+<details><summary>Recent history · UTC</summary><div id="history"></div></details></aside>
+<section aria-label="Tasks"><nav id="states"></nav><div id="cards"></div></section></div>
+</main><script src="/ui.js"></script></body></html>
